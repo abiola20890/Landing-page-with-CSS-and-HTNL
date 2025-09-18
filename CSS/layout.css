@@ -1,0 +1,148 @@
+.body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #40e0d0;
+  background-color: #121212;
+}
+.container {
+  display: grid;
+  grid-template-areas:
+    "logo logo"
+    "main right"
+    "footer footer";
+  grid-template-columns:   3fr 1fr;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+  gap: 10px;
+  padding: 10px;
+}
+header {
+  grid-area: logo;
+  background-color: #005a9c;
+  color: #ffffff;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+} 
+header img  {
+  height: 50px;
+}
+nav {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  font-weight: bold;
+  gap: 20px;
+}
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+.apply-btn {
+  background-color: #f2994a;
+  color: #ffffff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.apply-btn:hover {
+  background-color: #e0883f;
+}
+main {
+  grid-area: main;
+  background-color: #ffffff;
+  display: grid;
+  padding: 20px;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+  main img{
+  width: 100%;
+  padding: 15px; 
+  border-radius: 5px;
+  text-align: center; 
+  display: block; 
+  object-fit: cover;    
+}
+main h3 {
+  margin: 10px 0;
+  color: #0052cc;
+  text-align: center;
+}
+main p {
+  color: #032b5c;
+  font-size: 14px;
+  text-align: center;   
+  line-height: 1.5;     
+  margin:0;        
+}
+aside{
+  grid-area: right;
+  background-color: #0cb40f;
+  padding: 20px;
+  border-left: 5px solid #dddddd;
+}
+form {
+  display: flex;
+  flex-direction: column;
+}
+label {
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #0052cc;
+}
+input{
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #0052cc;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}footer {
+  grid-area: footer;
+  background-color: #333333;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+
+}
+.chat-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #0052cc;
+  color: #ffffff;
+  border: 5px groove #26f591;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.chat-btn:hover {
+  background-color: #0041a3;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+@media screen and (max-width: 768px) {
+  body {
+    background-color: #26f591;
+  
+  }
+}
